@@ -9,6 +9,8 @@ Deterministic Nostr sub-identity derivation — Python implementation of the
 [nsec-tree protocol](https://github.com/forgesworn/nsec-tree/blob/main/PROTOCOL.md)
 (NIP-IDENTITY-TREES `v1.1`).
 
+**Needs:** Python 3.11+. No network, no money, no account; you supply a Nostr nsec or, with the optional mnemonic extra, a mnemonic.
+
 Derives a tree of independent secp256k1 key pairs from a single master nsec.
 Each child key is a fully usable Nostr identity (nsec + npub) bound to a
 human-readable **purpose** string and a numeric **index**. Children are

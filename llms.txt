@@ -8,6 +8,8 @@
 > same `(purpose, index)` yields the same key in the Python, TypeScript, and Rust
 > implementations.
 
+Needs: Python 3.11+. No network, no money, no account; you supply a Nostr nsec or, with the optional mnemonic extra, a mnemonic.
+
 Install: `pip install nsec-tree` (add the `[mnemonic]` extra — `pip install nsec-tree[mnemonic]` —
 for the BIP-39 entry point). Python 3.11+. MIT. Import as `import nsec_tree`.
 
